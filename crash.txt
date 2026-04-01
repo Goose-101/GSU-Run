@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "C:\Users\solni\Desktop\New Game\test.py", line 22, in monkey_patch
+    main.main()
+  File "C:\Users\solni\Desktop\New Game\main.py", line 156, in main
+    player_rect = player.draw(screen, world)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\solni\Desktop\New Game\player.py", line 76, in draw
+    rect = scaled_img.get_rect(centerbottom=(x_2d, y_2d))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'pygame.rect.Rect' object has no attribute 'centerbottom'
